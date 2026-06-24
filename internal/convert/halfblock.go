@@ -18,7 +18,7 @@ func ConvertToHalfBlock(input string, width uint, mode string) (string, error) {
 		return "", err
 	}
 	height := uint(img.Bounds().Dy() * int(width) / img.Bounds().Dx())
-	resizedImg := resize.Resize(width, height, img, resize.Lanczos3)
+	resizedImg := resize.Resize(width, height, img, resize.NearestNeighbor)
 
 	var output string
 	for y := 0; y < int(height); y += 2 {
