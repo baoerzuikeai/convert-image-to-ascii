@@ -39,7 +39,7 @@ func ConvertToHalfBlock(input string, width uint, mode string) (string, error) {
 				strb2 = "0"
 			}
 
-			output += "\x1b[;2;" + strr1 + ";" + strg1 + ";" + strb1 + "m" + "\x1b[48;2;" + strr2 + ";" + strg2 + ";" + strb2 + "m" + "▀" + "\x1b[0m"
+			output += "\x1b[38;2;" + strr1 + ";" + strg1 + ";" + strb1 + "m" + "\x1b[48;2;" + strr2 + ";" + strg2 + ";" + strb2 + "m" + "▀" + "\x1b[0m"
 
 		}
 		output += "\n"
